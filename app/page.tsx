@@ -7,7 +7,6 @@ import {
   Bot,
   Sparkles,
   Brain,
-  Phone,
   Send,
   Instagram,
   ExternalLink,
@@ -750,16 +749,7 @@ function ContactSection() {
           viewport={{ once: true }}
         >
           <GlassCard className="p-8 md:p-12">
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-              <a
-                href="tel:+998884652508"
-                className="flex flex-col items-center p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-purple-500/30 hover:bg-purple-500/10 transition-all duration-300"
-              >
-                <Phone className="w-8 h-8 text-purple-400 mb-3" />
-                <span className="text-white/50 text-sm mb-1">Telefon</span>
-                <span className="text-white font-medium text-sm">+998 88 465 25 08</span>
-              </a>
-              
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
               <a
                 href="https://t.me/abduvakhobvna_25"
                 target="_blank"
@@ -851,12 +841,6 @@ function Footer() {
               className="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/30 hover:bg-purple-500/10 transition-all duration-300"
             >
               <Layers className="w-5 h-5 text-white/70" />
-            </a>
-            <a
-              href="tel:+998884652508"
-              className="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-purple-500/30 hover:bg-purple-500/10 transition-all duration-300"
-            >
-              <Phone className="w-5 h-5 text-white/70" />
             </a>
           </div>
 
